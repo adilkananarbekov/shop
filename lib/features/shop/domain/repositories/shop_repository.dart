@@ -1,0 +1,8 @@
+import 'package:fpdart/fpdart.dart';
+import '../../../../core/error/failures.dart';
+import '../entities/product.dart';
+
+abstract class ShopRepository {
+  Future<Either<Failure, List<Product>>> getProducts();
+  Future<Either<Failure, Product?>> getProductById(String id);
+}

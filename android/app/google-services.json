@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "562289951846",
+    "project_id": "programming-language-82271",
+    "storage_bucket": "programming-language-82271.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562289951846:android:e05d165f0b0a9055eb99a7",
+        "android_client_info": {
+          "package_name": "com.example.pl_lessons"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDypfTsy5N2aX_WURKfiDJq0fksPhJV5mc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
